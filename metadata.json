@@ -1,0 +1,5 @@
+{
+  "name": "Smart Health Hub",
+  "description": "A comprehensive healthcare platform for appointment booking and medicine reminders with Google API integration.",
+  "requestFramePermissions": ["geolocation"]
+}
